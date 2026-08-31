@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@libsql/client": "^0.17.4",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "zod": "^4.5.4"
+  },
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "type": "module",
+  "imports": {
+    "#resource/*.js": "./src/resources/*.js",
+    "#middleware/*.js": "./src/middleware/*.js",
+    "#utils/*.js": "./src/utils/*.js"
+  }
+}

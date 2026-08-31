@@ -1,0 +1,9 @@
+# CORS
+Cross-Origin Resource Sharing
+Ensures data requests are returned to source of data only (unless exceptions)
+
+# Express
+Web framework for Node.js
+
+# Insomnia
+App for testing HTTP requests and REST APIs etc...
