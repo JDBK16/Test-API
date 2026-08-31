@@ -14,7 +14,7 @@
   },
   "type": "module",
   "imports": {
-    "#resource/*.js": "./src/resources/*.js",
+    "#resources/*.js": "./src/resources/*.js",
     "#middleware/*.js": "./src/middleware/*.js",
     "#utils/*.js": "./src/utils/*.js"
   }
